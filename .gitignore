@@ -32,3 +32,10 @@ __pycache__/
 
 # OS
 .DS_Store
+
+# Environment & Virtualenv
+.env
+.venv/
+dist/
+build/
+*.egg-info/

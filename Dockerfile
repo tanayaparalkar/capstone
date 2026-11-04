@@ -55,7 +55,7 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
 #   deliberately lets GitCommandNotFound propagate, so scanning any git
 #   repository without this binary fails with PROVIDER_ERROR.
 RUN apt-get update \
-    && apt-get install --no-install-recommends --yes \
+    && apt-get install --no-install-recommends --fix-missing --yes \
         ca-certificates \
         curl \
         git \

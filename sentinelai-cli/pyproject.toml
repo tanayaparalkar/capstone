@@ -1,5 +1,5 @@
 [project]
-name = "sentinelai-cli"
+name = "nitaanth-sentinelai"
 version = "0.1.0"
 description = "SentinelAI CLI - AI-Powered Vulnerability Detection for DevSecOps"
 requires-python = ">=3.9"
