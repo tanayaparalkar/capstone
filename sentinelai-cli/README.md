@@ -22,6 +22,14 @@ Three primary commands:
 
 ## Install
 
+### 1. From PyPI (Global Package / CLI)
+
+```bash
+pip install nitaanth-sentinelai
+```
+
+### 2. From Source (Development / Editable)
+
 ```bash
 cd sentinelai-cli
 python3 -m venv .venv
